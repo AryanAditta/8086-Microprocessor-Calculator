@@ -35,3 +35,5 @@ The project demonstrates low-level arithmetic control, keyboard input, branching
 `8086` · `Assembly Language` · `Microprocessor Systems` · `Low-Level I/O` · `Arithmetic Control`
 
 This project is part of my undergraduate digital-hardware and microprocessor background.
+
+[Academic Website](https://aryanaditta.github.io/academic/) · [Selected Engineering Projects](https://aryanaditta.github.io/academic/projects.html)
